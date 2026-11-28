@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:15:05.143Z",
+  "updatedAt": "2026-11-28T18:17:04.612Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -18,7 +18,7 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-11-28T16:15:05.143Z"
+    "standingsUpdatedAt": "2026-11-28T18:17:04.612Z"
   },
   "standings": [
     {
@@ -81,8 +81,8 @@
       "w": 7,
       "d": 3,
       "l": 6,
-      "gf": 26,
-      "ga": 26,
+      "gf": 28,
+      "ga": 28,
       "gd": 0,
       "pts": 24
     },
@@ -107,8 +107,8 @@
       "w": 4,
       "d": 5,
       "l": 7,
-      "gf": 16,
-      "ga": 22,
+      "gf": 18,
+      "ga": 24,
       "gd": -6,
       "pts": 17
     },
