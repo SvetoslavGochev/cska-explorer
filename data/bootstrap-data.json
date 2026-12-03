@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:21:08.093Z",
+  "updatedAt": "2026-12-03T18:22:51.183Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -18,11 +18,24 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-11-29T14:14:02.079Z"
+    "standingsUpdatedAt": "2026-12-03T18:22:51.183Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "Лудогорец",
+      "logo": "https://sportal365images.com/process/smp-images-production/sports-data-sportal365/27042026/d5401300-fba0-4094-94dd-43c860cd3c8d.png?operations=fit(70:70)",
+      "mp": 15,
+      "w": 11,
+      "d": 3,
+      "l": 1,
+      "gf": 28,
+      "ga": 11,
+      "gd": 17,
+      "pts": 36
+    },
+    {
+      "rank": 2,
       "team": "ЦСКА София",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/03092025/9456e279-8cf2-4895-9443-7df8c0bf213e.png?operations=autocrop(150:150)",
       "mp": 15,
@@ -35,30 +48,17 @@
       "pts": 35
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Левски София",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/07092026/74fe7b4c-544a-4410-afc5-8d59fe9fabb5.png?operations=autocrop(150:150)",
-      "mp": 14,
+      "mp": 15,
       "w": 11,
       "d": 2,
-      "l": 1,
+      "l": 2,
       "gf": 29,
-      "ga": 9,
-      "gd": 20,
+      "ga": 10,
+      "gd": 19,
       "pts": 35
-    },
-    {
-      "rank": 3,
-      "team": "Лудогорец",
-      "logo": "https://sportal365images.com/process/smp-images-production/sports-data-sportal365/27042026/d5401300-fba0-4094-94dd-43c860cd3c8d.png?operations=fit(70:70)",
-      "mp": 14,
-      "w": 10,
-      "d": 3,
-      "l": 1,
-      "gf": 27,
-      "ga": 11,
-      "gd": 16,
-      "pts": 33
     },
     {
       "rank": 4,
