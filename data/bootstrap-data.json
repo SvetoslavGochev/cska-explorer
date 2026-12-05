@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:13:46.888Z",
+  "updatedAt": "2026-12-05T16:15:04.687Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -18,11 +18,24 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-12-05T14:14:19.947Z"
+    "standingsUpdatedAt": "2026-12-05T16:15:04.687Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "ЦСКА София",
+      "logo": "https://sportal365images.com/process/smp-images-production/assets/03092025/9456e279-8cf2-4895-9443-7df8c0bf213e.png?operations=autocrop(150:150)",
+      "mp": 16,
+      "w": 11,
+      "d": 5,
+      "l": 0,
+      "gf": 36,
+      "ga": 12,
+      "gd": 24,
+      "pts": 38
+    },
+    {
+      "rank": 2,
       "team": "Лудогорец",
       "logo": "https://sportal365images.com/process/smp-images-production/sports-data-sportal365/27042026/d5401300-fba0-4094-94dd-43c860cd3c8d.png?operations=fit(70:70)",
       "mp": 15,
@@ -33,19 +46,6 @@
       "ga": 11,
       "gd": 17,
       "pts": 36
-    },
-    {
-      "rank": 2,
-      "team": "ЦСКА София",
-      "logo": "https://sportal365images.com/process/smp-images-production/assets/03092025/9456e279-8cf2-4895-9443-7df8c0bf213e.png?operations=autocrop(150:150)",
-      "mp": 15,
-      "w": 10,
-      "d": 5,
-      "l": 0,
-      "gf": 35,
-      "ga": 12,
-      "gd": 23,
-      "pts": 35
     },
     {
       "rank": 3,
@@ -68,8 +68,8 @@
       "w": 9,
       "d": 3,
       "l": 5,
-      "gf": 36,
-      "ga": 21,
+      "gf": 37,
+      "ga": 22,
       "gd": 15,
       "pts": 30
     },
@@ -172,8 +172,8 @@
       "w": 2,
       "d": 7,
       "l": 8,
-      "gf": 18,
-      "ga": 31,
+      "gf": 19,
+      "ga": 32,
       "gd": -13,
       "pts": 13
     },
@@ -194,13 +194,13 @@
       "rank": 14,
       "team": "Септември София",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/01032021/1614602934115.png?operations=autocrop(150:150)",
-      "mp": 15,
+      "mp": 16,
       "w": 3,
       "d": 3,
-      "l": 9,
+      "l": 10,
       "gf": 12,
-      "ga": 25,
-      "gd": -13,
+      "ga": 26,
+      "gd": -14,
       "pts": 12
     }
   ],
