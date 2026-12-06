@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:16:37.291Z",
+  "updatedAt": "2026-12-06T11:13:01.525Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -8,8 +8,8 @@
       "standingsUpdated": true,
       "standingsProvider": "sportal"
     },
-    "squadUpdatedAt": "2026-12-06T04:16:37.291Z",
-    "playerStatsUpdatedAt": "2026-12-06T04:16:37.291Z",
+    "squadUpdatedAt": "2026-12-06T11:13:01.525Z",
+    "playerStatsUpdatedAt": "2026-12-06T11:13:01.525Z",
     "squadRefresh": {
       "provider": "sportal+flashscore",
       "rosterPlayers": 27,
