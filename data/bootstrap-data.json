@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:19:20.546Z",
+  "updatedAt": "2026-12-06T14:14:18.984Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -18,7 +18,7 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-12-06T12:19:20.546Z"
+    "standingsUpdatedAt": "2026-12-06T14:14:18.984Z"
   },
   "standings": [
     {
@@ -36,6 +36,19 @@
     },
     {
       "rank": 2,
+      "team": "Левски София",
+      "logo": "https://sportal365images.com/process/smp-images-production/assets/07092026/74fe7b4c-544a-4410-afc5-8d59fe9fabb5.png?operations=autocrop(150:150)",
+      "mp": 16,
+      "w": 11,
+      "d": 3,
+      "l": 2,
+      "gf": 29,
+      "ga": 10,
+      "gd": 19,
+      "pts": 36
+    },
+    {
+      "rank": 3,
       "team": "Лудогорец",
       "logo": "https://sportal365images.com/process/smp-images-production/sports-data-sportal365/27042026/d5401300-fba0-4094-94dd-43c860cd3c8d.png?operations=fit(70:70)",
       "mp": 15,
@@ -46,19 +59,6 @@
       "ga": 11,
       "gd": 17,
       "pts": 36
-    },
-    {
-      "rank": 3,
-      "team": "Левски София",
-      "logo": "https://sportal365images.com/process/smp-images-production/assets/07092026/74fe7b4c-544a-4410-afc5-8d59fe9fabb5.png?operations=autocrop(150:150)",
-      "mp": 15,
-      "w": 11,
-      "d": 2,
-      "l": 2,
-      "gf": 29,
-      "ga": 10,
-      "gd": 19,
-      "pts": 35
     },
     {
       "rank": 4,
@@ -127,6 +127,19 @@
     },
     {
       "rank": 9,
+      "team": "Локомотив Пловдив",
+      "logo": "https://sportal365images.com/process/smp-images-production/assets/20072021/1626789441187.png?operations=crop(0:0:150:150)",
+      "mp": 17,
+      "w": 4,
+      "d": 5,
+      "l": 8,
+      "gf": 9,
+      "ga": 18,
+      "gd": -9,
+      "pts": 17
+    },
+    {
+      "rank": 10,
       "team": "Славия",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/27012025/2e5c7ae3-7b01-4b9e-90a9-20bd0cf94111.png?operations=autocrop(150:150)",
       "mp": 17,
@@ -136,19 +149,6 @@
       "gf": 10,
       "ga": 11,
       "gd": -1,
-      "pts": 16
-    },
-    {
-      "rank": 10,
-      "team": "Локомотив Пловдив",
-      "logo": "https://sportal365images.com/process/smp-images-production/assets/20072021/1626789441187.png?operations=crop(0:0:150:150)",
-      "mp": 16,
-      "w": 4,
-      "d": 4,
-      "l": 8,
-      "gf": 9,
-      "ga": 18,
-      "gd": -9,
       "pts": 16
     },
     {
