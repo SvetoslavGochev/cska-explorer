@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:14:18.984Z",
+  "updatedAt": "2026-12-06T16:14:43.031Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -18,7 +18,7 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-12-06T14:14:18.984Z"
+    "standingsUpdatedAt": "2026-12-06T16:14:43.031Z"
   },
   "standings": [
     {
@@ -42,8 +42,8 @@
       "w": 11,
       "d": 3,
       "l": 2,
-      "gf": 29,
-      "ga": 10,
+      "gf": 30,
+      "ga": 11,
       "gd": 19,
       "pts": 36
     },
@@ -75,6 +75,19 @@
     },
     {
       "rank": 5,
+      "team": "Ботев Пловдив",
+      "logo": "https://sportal365images.com/process/smp-images-production/assets/15032021/1615811475705.png?operations=autocrop(150:150)",
+      "mp": 17,
+      "w": 8,
+      "d": 3,
+      "l": 6,
+      "gf": 29,
+      "ga": 28,
+      "gd": 1,
+      "pts": 27
+    },
+    {
+      "rank": 6,
       "team": "Арда",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/21082025/4942be1a-cf85-4ba1-a6d5-38ec7cd7cfba.png?operations=crop(0:0:150:150)",
       "mp": 17,
@@ -85,19 +98,6 @@
       "ga": 25,
       "gd": -2,
       "pts": 25
-    },
-    {
-      "rank": 6,
-      "team": "Ботев Пловдив",
-      "logo": "https://sportal365images.com/process/smp-images-production/assets/15032021/1615811475705.png?operations=autocrop(150:150)",
-      "mp": 16,
-      "w": 7,
-      "d": 3,
-      "l": 6,
-      "gf": 28,
-      "ga": 28,
-      "gd": 0,
-      "pts": 24
     },
     {
       "rank": 7,
@@ -116,13 +116,13 @@
       "rank": 8,
       "team": "Спартак Варна",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/11032021/1615465401411.png?operations=autocrop(150:150)",
-      "mp": 16,
+      "mp": 17,
       "w": 4,
       "d": 5,
-      "l": 7,
+      "l": 8,
       "gf": 15,
-      "ga": 26,
-      "gd": -11,
+      "ga": 27,
+      "gd": -12,
       "pts": 17
     },
     {
@@ -133,8 +133,8 @@
       "w": 4,
       "d": 5,
       "l": 8,
-      "gf": 9,
-      "ga": 18,
+      "gf": 10,
+      "ga": 19,
       "gd": -9,
       "pts": 17
     },
