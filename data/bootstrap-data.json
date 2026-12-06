@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:14:43.031Z",
+  "updatedAt": "2026-12-06T18:16:31.720Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -8,8 +8,8 @@
       "standingsUpdated": true,
       "standingsProvider": "sportal"
     },
-    "squadUpdatedAt": "2026-12-06T11:13:01.525Z",
-    "playerStatsUpdatedAt": "2026-12-06T11:13:01.525Z",
+    "squadUpdatedAt": "2026-12-06T18:16:31.720Z",
+    "playerStatsUpdatedAt": "2026-12-06T18:16:31.720Z",
     "squadRefresh": {
       "provider": "sportal+flashscore",
       "rosterPlayers": 27,
@@ -18,7 +18,7 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-12-06T16:14:43.031Z"
+    "standingsUpdatedAt": "2026-12-06T18:16:30.910Z"
   },
   "standings": [
     {
@@ -81,9 +81,9 @@
       "w": 8,
       "d": 3,
       "l": 6,
-      "gf": 29,
+      "gf": 30,
       "ga": 28,
-      "gd": 1,
+      "gd": 2,
       "pts": 27
     },
     {
@@ -121,8 +121,8 @@
       "d": 5,
       "l": 8,
       "gf": 15,
-      "ga": 27,
-      "gd": -12,
+      "ga": 28,
+      "gd": -13,
       "pts": 17
     },
     {
