@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:17:00.714Z",
+  "updatedAt": "2026-12-07T16:17:11.049Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -18,11 +18,24 @@
       "statsUpdated": true,
       "warnings": []
     },
-    "standingsUpdatedAt": "2026-12-06T18:16:30.910Z"
+    "standingsUpdatedAt": "2026-12-07T16:17:11.049Z"
   },
   "standings": [
     {
       "rank": 1,
+      "team": "Лудогорец",
+      "logo": "https://sportal365images.com/process/smp-images-production/sports-data-sportal365/27042026/d5401300-fba0-4094-94dd-43c860cd3c8d.png?operations=fit(70:70)",
+      "mp": 16,
+      "w": 12,
+      "d": 3,
+      "l": 1,
+      "gf": 29,
+      "ga": 11,
+      "gd": 18,
+      "pts": 39
+    },
+    {
+      "rank": 2,
       "team": "ЦСКА София",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/03092025/9456e279-8cf2-4895-9443-7df8c0bf213e.png?operations=autocrop(150:150)",
       "mp": 16,
@@ -35,7 +48,7 @@
       "pts": 38
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Левски София",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/07092026/74fe7b4c-544a-4410-afc5-8d59fe9fabb5.png?operations=autocrop(150:150)",
       "mp": 16,
@@ -45,19 +58,6 @@
       "gf": 30,
       "ga": 11,
       "gd": 19,
-      "pts": 36
-    },
-    {
-      "rank": 3,
-      "team": "Лудогорец",
-      "logo": "https://sportal365images.com/process/smp-images-production/sports-data-sportal365/27042026/d5401300-fba0-4094-94dd-43c860cd3c8d.png?operations=fit(70:70)",
-      "mp": 15,
-      "w": 11,
-      "d": 3,
-      "l": 1,
-      "gf": 28,
-      "ga": 11,
-      "gd": 17,
       "pts": 36
     },
     {
@@ -103,13 +103,13 @@
       "rank": 7,
       "team": "Черно море",
       "logo": "https://sportal365images.com/process/smp-images-production/assets/team/logo/15-Cherno-More-Varna-logo.png",
-      "mp": 16,
+      "mp": 17,
       "w": 4,
       "d": 5,
-      "l": 7,
+      "l": 8,
       "gf": 18,
-      "ga": 24,
-      "gd": -6,
+      "ga": 25,
+      "gd": -7,
       "pts": 17
     },
     {
