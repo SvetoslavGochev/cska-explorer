@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:25:59.186Z",
+  "updatedAt": "2026-12-14T19:15:54.808Z",
   "source": {
     "note": "Live standings refreshed from sportal.",
     "validation": {
@@ -8,12 +8,12 @@
       "standingsUpdated": true,
       "standingsProvider": "sportal"
     },
-    "squadUpdatedAt": "2026-12-14T12:25:59.186Z",
-    "playerStatsUpdatedAt": "2026-12-14T12:25:59.186Z",
+    "squadUpdatedAt": "2026-12-14T19:15:54.808Z",
+    "playerStatsUpdatedAt": "2026-12-14T19:15:54.808Z",
     "squadRefresh": {
       "provider": "sportal+flashscore",
       "rosterPlayers": 27,
-      "flashscoreRows": 110,
+      "flashscoreRows": 127,
       "matchedPlayers": 24,
       "statsUpdated": true,
       "warnings": []
@@ -226,7 +226,7 @@
           "number": 25,
           "countryName": "България",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
-          "matches": 1,
+          "matches": 2,
           "goals": 0,
           "assists": 1,
           "savesPerMatch": null,
@@ -268,7 +268,7 @@
           "number": 4,
           "countryName": "Португалия",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/31-Portugal-flag.png",
-          "matches": 12,
+          "matches": 13,
           "goals": 1,
           "assists": 1
         },
@@ -277,8 +277,8 @@
           "number": 5,
           "countryName": "Кот д'Ивоар",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/1-Ivory-Coast-flag.png",
-          "matches": 26,
-          "goals": 2,
+          "matches": 27,
+          "goals": 3,
           "assists": 0
         },
         {
@@ -286,7 +286,7 @@
           "number": 14,
           "countryName": "България",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
-          "matches": 27,
+          "matches": 28,
           "goals": 1,
           "assists": 1
         },
@@ -304,7 +304,7 @@
           "number": 19,
           "countryName": "България",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
-          "matches": 17,
+          "matches": 18,
           "goals": 0,
           "assists": 2
         },
@@ -322,8 +322,8 @@
           "number": 37,
           "countryName": "Ейре",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/7-Ireland-flag.png",
-          "matches": 7,
-          "goals": 0,
+          "matches": 8,
+          "goals": 1,
           "assists": 0
         },
         {
@@ -331,7 +331,7 @@
           "number": 91,
           "countryName": "България",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
-          "matches": 0,
+          "matches": 1,
           "goals": 0,
           "assists": 0
         }
@@ -351,7 +351,7 @@
           "number": 7,
           "countryName": "Беларус",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/126-Belarus-flag.png",
-          "matches": 25,
+          "matches": 26,
           "goals": 2,
           "assists": 0
         },
@@ -369,8 +369,8 @@
           "number": 11,
           "countryName": "Франция",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/28-France-flag.png",
-          "matches": 18,
-          "goals": 0,
+          "matches": 19,
+          "goals": 1,
           "assists": 3
         },
         {
@@ -378,7 +378,7 @@
           "number": 30,
           "countryName": "България",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
-          "matches": 14,
+          "matches": 15,
           "goals": 1,
           "assists": 0
         },
@@ -396,7 +396,7 @@
           "number": 94,
           "countryName": "ЦАР",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/64-Central-African-Rep-flag.png",
-          "matches": 18,
+          "matches": 19,
           "goals": 1,
           "assists": 1
         },
@@ -405,7 +405,7 @@
           "number": 99,
           "countryName": "Камерун",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/52-Cameroon-flag.png",
-          "matches": 24,
+          "matches": 25,
           "goals": 1,
           "assists": 2
         }
@@ -416,7 +416,7 @@
           "number": 9,
           "countryName": "Аржентина",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/55-Argentina-flag.png",
-          "matches": 27,
+          "matches": 28,
           "goals": 9,
           "assists": 3
         },
@@ -425,27 +425,27 @@
           "number": 10,
           "countryName": "Нидерландия",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/25-Netherlands-flag.png",
-          "matches": 26,
-          "goals": 14,
+          "matches": 27,
+          "goals": 15,
           "assists": 3
-        },
-        {
-          "name": "Васил Каймаканов",
-          "number": 11,
-          "countryName": "България",
-          "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
-          "matches": 2,
-          "goals": 0,
-          "assists": 0
         },
         {
           "name": "Йоанис Питас",
           "number": 28,
           "countryName": "Кипър",
           "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/140-Cyprus-flag.png",
-          "matches": 29,
-          "goals": 10,
+          "matches": 31,
+          "goals": 12,
           "assists": 4
+        },
+        {
+          "name": "Васил Каймаканов",
+          "number": 34,
+          "countryName": "България",
+          "countryFlagUrl": "https://sportal365images.com/process/smp-images-production/assets/country/flag/14-Bulgaria-flag.png",
+          "matches": 3,
+          "goals": 0,
+          "assists": 0
         },
         {
           "name": "Лео Перейра",
